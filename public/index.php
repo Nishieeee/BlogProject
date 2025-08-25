@@ -51,7 +51,7 @@
             <div class="comment-input">
                <form id="commentForm">
                     <input type="text" name="name" id="commenter-name" placeholder="name">
-                    <input type="text" name="comment" id="comment" placeholder="comment">
+                    <input type="text" name="comment" id="comment" placeholder="comment" required>
                     <input type="submit" value="submit" placeholder="submit">
                </form>
             </div>

@@ -6,8 +6,11 @@ export function openComment() {
   
   openComments.forEach((button) => {
     button.addEventListener("click", () => {
+      
       const post_id = button.dataset.postId;
+      console.log(post_id);
 
+      commentSection.dataset.postId = post_id;
       fetch(`../api/get_comments.php?post_id=${post_id}`)
         .then((res) => res.json())
         .then((comments) => {

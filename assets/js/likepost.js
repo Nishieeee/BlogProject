@@ -3,8 +3,8 @@ export function likeDPost() {
   likeBtn.forEach((btn) => {
     btn.addEventListener("click", () => {
       const postId = btn.dataset.postId;
-      likePost(postId);
       btn.classList.add(".liked-post");
+      likePost(postId);  
     });
   });
 }

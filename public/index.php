@@ -46,14 +46,21 @@
             </div>
             <div class="comments-lists">
                 <!-- Comments are displayed here -->
+                 
+            </div>
+            <div class="comment-input">
+               <form id="commentForm">
+                    <input type="text" name="name" id="commenter-name" placeholder="name">
+                    <input type="text" name="comment" id="comment" placeholder="comment">
+                    <input type="submit" value="submit" placeholder="submit">
+               </form>
             </div>
         </div>
     </div>
 
-    
-    <script type="module" src="../assets/js/reaction.js"></script>
     <script type="module" src="../assets/js/opencomment.js"></script>
     <script type="module" src="../assets/js/displayPosts.js"></script>
     <script type="module" src="../assets/js/likepost.js"></script>
+    <script src="../assets/js/submitComment.js"></script>
 </body>
 </html>

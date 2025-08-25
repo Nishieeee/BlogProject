@@ -1,6 +1,6 @@
 import { likeDPost } from "./likepost.js";
 import { openComment } from "./opencomment.js";
-import { reaction } from "./reaction.js";
+
 
 window.addEventListener("DOMContentLoaded", () => {
   const postsContainer = document.querySelector(".posts-container");
@@ -44,7 +44,6 @@ window.addEventListener("DOMContentLoaded", () => {
             </div>
           `;
           openComment();
-          reaction();
           likeDPost();
         });
       } else {

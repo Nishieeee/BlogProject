@@ -1,0 +1,58 @@
+import { likeDPost } from "./likepost.js";
+import { openComment } from "./opencomment.js";
+import { reaction } from "./reaction.js";
+
+window.addEventListener("DOMContentLoaded", () => {
+  const postsContainer = document.querySelector(".posts-container");
+
+  fetch("../api/get_posts.php")
+    .then((res) => res.json())
+    .then((posts) => {
+      if (posts.length > 0) {
+        // postsContainer.innerHTML = "";
+
+        posts.forEach((post) => {
+          postsContainer.innerHTML += `
+            <div class="post">
+              <div class="post-header">
+                <h2 class="post-title">${post.title}</h2>
+                <p class="post-date">${post.created_at}</p>
+                <div class="post-tags">
+                  <button>${post.tags ?? ""}</button>
+                </div>
+              </div>
+              <div class="post-content">
+                <div class="post-description">
+                  <p>${post.content}</p>
+                </div>
+                <div class="post-images"></div>
+              </div>
+              <div class="post-toolbar">
+                <div class="post-interact like-post" id="like-post" data-post-id="${
+                  post.id
+                }">
+                  <h4>Like <span id="likes-${post.id}">${post.likes}</span></h4>
+                </div>
+                <div id="${
+                  post.id
+                }" class="post-interact post-comments" data-post-id="${
+            post.id
+          }">
+                  <h4>Comment</h4>
+                </div>
+              </div>
+            </div>
+          `;
+          openComment();
+          reaction();
+          likeDPost();
+        });
+      } else {
+        postsContainer.innerHTML = "<h3>No Post Found</h3>";
+      }
+    })
+    .catch((err) => {
+      console.error("Error loading posts:", err);
+      postsContainer.innerHTML = "<h3>Error loading posts</h3>";
+    });
+});

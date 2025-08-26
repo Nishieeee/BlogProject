@@ -179,11 +179,38 @@ ul li {
   padding: 5px 10px;
 }
 .comments-lists {
-    height: 60vh;
-    overflow-x: scroll;
-    scrollbar-color: rgb(38, 80, 172);
+  height: 60vh;
+  overflow-x: scroll;
+  scrollbar-color: rgb(38, 80, 172);
 }
 .comment-date {
   font-size: 0.5rem;
   color: rgb(129, 129, 129);
+}
+
+.dialog-container .comment-input {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.dialog-container .comment-input .commentForm {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: 100%;
+}
+.comment-input .commentForm #comment {
+  padding: 5px 10px;
+  width: 80%;
+  border-radius: 10px;
+}
+.comment-input .commentForm #submitComment {
+  padding: 5px 10px;
+  width: 15%;
+  background-color: rgb(38, 80, 172);
+  color: white;
+  font-weight: 700;
+  border: 1px solid #ccc;
+  border-radius: 4px;
 }

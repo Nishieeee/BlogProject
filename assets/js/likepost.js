@@ -1,10 +1,15 @@
+var liked = false;
+
 export function likeDPost() {
   const likeBtn = document.querySelectorAll(".like-post");
   likeBtn.forEach((btn) => {
     btn.addEventListener("click", () => {
-      const postId = btn.dataset.postId;
-      btn.classList.add(".liked-post");
-      likePost(postId);  
+      if (!liked) {
+        liked = true;
+        btn.classList.add("liked-post");
+        const postId = btn.dataset.postId;
+        likePost(postId);
+      }
     });
   });
 }

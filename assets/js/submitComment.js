@@ -1,14 +1,12 @@
 const dialog = document.querySelector(".dialog");
 const commentForm = document.querySelector("#commentForm");
 const commentContainer = document.querySelector(".comments-lists");
-commentForm.addEventListener("submit", async () => {
+commentForm.addEventListener("submit", async (e) => {
   const postId = dialog.dataset.postId;
   const comment = commentForm.querySelector("input[name='comment']").value;
-  const name = commentForm.querySelector("input[name='name']").value;
 
   const formData = new FormData();
   formData.append("post_id", postId);
-  formData.append("name", name);
   formData.append("comment", comment);
 
   const res = await fetch("../api/comment_submit.php", {

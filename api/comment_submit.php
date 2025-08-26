@@ -2,6 +2,7 @@
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
 
+session_start();
 include __DIR__ . "/../config/db.php";
 header("Content-Type: application/json");
 
@@ -17,7 +18,7 @@ if (!isset($_POST['post_id']) || !isset($_POST['comment'])) {
 
 $postId = intval($_POST['post_id']);
 $comment = $conn->real_escape_string($_POST['comment']);
-$name = $conn->real_escape_string($_POST['name']);
+$name = $_SESSION['username'] ?? "Guest";
 
 $sql = "INSERT INTO comments (post_id, name, comment, approved, created_at) 
         VALUES ($postId, '$name', '$comment', 0, NOW())";

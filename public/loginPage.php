@@ -16,7 +16,10 @@
                 <div class="login-input">
                     <input type="text" name="username" id="username" placeholder="Username" required>
                     <input type="password" name="password" id="password" placeholder="Password" required>
-                    <input type="submit" value="Submit" class="signin">
+                    <input type="submit" value="Sign In" class="signin">
+                </div>
+                <div class="gt-signup">
+                    <p><span>Don't have an account?</span> <a href="">Sign up</a></p>
                 </div>
             </div>
         </form>

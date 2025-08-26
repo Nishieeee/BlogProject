@@ -1,3 +1,4 @@
+<?php session_start(); ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -10,7 +11,7 @@
     <Header>
         <div class="header-container">
             <div class="logo">
-                <h3>My Blog</h3>
+                <h3><?= isset($_SESSION['username']) ? 'Hello, ' . $_SESSION["username"] . "!" : 'Blog'; ?></h3>
             </div>
             <nav>
                 <ul class="nav-list">
@@ -20,7 +21,7 @@
                 </ul>
             </nav>
             <div class="auth-button">
-                <button>LogIn</button>
+                <button id="authButton" onClick="window.location.href='loginPage.php'" class="<?= isset($_SESSION) ?'logout' : 'login'; ?>"><?= isset($_SESSION['username']) ? 'Logout' : 'login'; ?></button>
             </div>
         </div>
     </Header>
@@ -45,8 +46,7 @@
                 <button id="close-btn"><h4>X</h4></button>
             </div>
             <div class="comments-lists">
-                <!-- Comments are displayed here -->
-                 
+                <!-- Comments are displayed here -->               
             </div>
             <div class="comment-input">
                <form id="commentForm">
@@ -62,5 +62,18 @@
     <script type="module" src="../assets/js/displayPosts.js"></script>
     <script type="module" src="../assets/js/likepost.js"></script>
     <script src="../assets/js/submitComment.js"></script>
+    <script>    
+        document.querySelector(".logout").addEventListener("click", async () => {
+        fetch("../api/auth/logout.php")
+            .then((res) => res.json())
+            .then((data) => {
+            if (data.success) {
+                alert("log out successfully");
+                logout.classlist.remove("logout");
+                window.location.href = "index.php";
+            }
+            });
+        });
+    </script>
 </body>
 </html>

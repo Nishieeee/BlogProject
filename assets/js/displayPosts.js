@@ -9,7 +9,7 @@ window.addEventListener("DOMContentLoaded", () => {
     .then((res) => res.json())
     .then((posts) => {
       if (posts.length > 0) {
-        // postsContainer.innerHTML = "";
+        postsContainer.innerHTML = "";
 
         posts.forEach((post) => {
           postsContainer.innerHTML += `
@@ -38,7 +38,7 @@ window.addEventListener("DOMContentLoaded", () => {
                 }" class="post-interact post-comments" data-post-id="${
             post.id
           }">
-                  <h4>Comment</h4>
+                  <h4>Comments</h4>
                 </div>
               </div>
             </div>

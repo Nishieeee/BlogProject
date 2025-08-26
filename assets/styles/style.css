@@ -61,17 +61,34 @@ ul li {
   justify-content: center;
 }
 .search-nav .search-container {
-  width: 20%;
+  width: 40%;
   display: flex;
   align-items: center;
-  justify-content: space-evenly;
+  justify-content: center;
+  gap: 10px;
 }
-.search-container #search-input {
-  padding: 2px;
+#search-input {
+  padding: 5px 10px;
+  width: 100%;
   width: 50%;
-  border-radius: 50px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
 }
-
+#newPostBtn {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: rgb(38, 80, 172);
+  color: white;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#newPostBtn span {
+  font-size: larger;
+  margin-right: 5px;
+}
 .container {
   padding: 2rem 4rem;
 }
@@ -121,7 +138,15 @@ ul li {
   align-items: center;
   justify-content: center;
 }
-
+.posts-content .post-description {
+  margin-bottom: 10px;
+}
+.post-images {
+  width: 100%;
+}
+.post-content .post-images img {
+  width: 100%;
+}
 .liked-post {
   background-color: blue;
   color: white;
@@ -203,6 +228,7 @@ ul li {
 .comment-input .commentForm #comment {
   padding: 5px 10px;
   width: 80%;
+  border: 1px solid #ccc;
   border-radius: 10px;
 }
 .comment-input .commentForm #submitComment {

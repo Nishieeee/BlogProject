@@ -29,7 +29,10 @@
         <nav class="search-nav">
             <div class="search-container">
                 <h4>Search Post</h4>
-                <input type="search" name="searchpost" id="search_input" placeholder="search...">
+                <input type="search" name="searchpost" id="search-input" placeholder="search...">
+            </div>
+            <div>
+                <button onClick="window.location.href='addPost.php'" id="newPostBtn"> <span>+</span> New Post</button>
             </div>
         </nav>
         <section class="container">

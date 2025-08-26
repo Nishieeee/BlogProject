@@ -10,8 +10,6 @@ loginForm.addEventListener("submit", async (e) => {
   formData.append("username", username);
   formData.append("password", password);
 
-  console.log(username);
-  console.log(password);
   const res = await fetch("../api/auth/login.php", {
     method: "POST",
     body: formData,

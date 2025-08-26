@@ -1,0 +1,91 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+main {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+form {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  height: 85%;
+  width: 50%;
+}
+
+.container {
+  height: 100%;
+  width: 100%;
+  padding: 10px;
+}
+.header {
+  padding: 20px;
+  color: rgb(38, 80, 172);
+  border-bottom: 1px solid #ccc;
+}
+.content {
+  padding: 20px;
+}
+.content h2 {
+  margin-bottom: 10px;
+}
+.content input[name="title"] {
+  width: 100%;
+  padding: 20px 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1.5rem;
+}
+.content input[name="content"] {
+  margin-top: 10px;
+  width: 100%;
+  height: 200px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  display: flex;
+  align-items: start;
+  justify-content: start;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  vertical-align: top;
+}
+.additional {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.additional div {
+  width: 33.33%;
+}
+.content input[name="tag"] {
+  margin-top: 10px;
+  width: 60%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  color: black;
+  font-size: 0.8rem;
+}
+.submit-btn {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+
+}
+.content input[name="submit"] {
+  padding: 10px 20px;
+  font-size: medium;
+  border: 1px solid #ccc;
+  background-color: rgb(38, 80, 172);
+  color: white;
+  font-weight: 700;
+  border-radius: 10px;
+}

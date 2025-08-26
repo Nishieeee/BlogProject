@@ -25,7 +25,9 @@ window.addEventListener("DOMContentLoaded", () => {
                 <div class="post-description">
                   <p>${post.content}</p>
                 </div>
-                <div class="post-images"></div>
+                <div class="post-images">
+                  <img src="../${post.image ?? "#"}" class="post-img" style="${post.image ? "" : "display:none;"}">
+                </div>
               </div>
               <div class="post-toolbar">
                 <div class="post-interact like-post" id="like-post" data-post-id="${

@@ -7,7 +7,7 @@
 
         $username = $conn->real_escape_string($_POST['username']);
         $password = $_POST['password'];
-
+ 
         $sql = "SELECT * FROM users WHERE username = '$username' LIMIT 1";
         $result = $conn->query($sql);
 

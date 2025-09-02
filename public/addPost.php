@@ -38,13 +38,6 @@
             </div>
         </form>
     </main>
-    <!-- <form id="post">
-        <input type="text" name="title" id="title" placeholder="title">
-        <input type="text" name="content" id="content" placeholder="content">
-        <input type="text" name="tag" id="tag" placehoder="tag">
-        <input type="file" name="image" id="image" placeholder="image">
-        <input type="submit" value="Submit">
-    </form> -->
     <script src="../assets/js/newPost.js"></script>
 </body>
 </html>

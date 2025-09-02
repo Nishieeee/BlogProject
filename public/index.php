@@ -16,6 +16,7 @@
             <nav>
                 <ul class="nav-list">
                     <li class="nav-item"><a href="">Posts</a></li>
+                    <li class="nav-item"><a href="profile.php">My Profile</a></li>
                     <li class="nav-item"><a href="">About</a></li>
                     <li class="nav-item"><a href="">Contact</a></li>
                 </ul>

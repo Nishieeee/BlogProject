@@ -23,6 +23,7 @@
             </nav>
             <div class="auth-button">
                 <button id="authButton" onClick="window.location.href='loginPage.php'" class="<?= isset($_SESSION) ?'logout' : 'login'; ?>"><?= isset($_SESSION['username']) ? 'Logout' : 'login'; ?></button>
+                <button id="authButton" onClick="window.location.href='registerPage.php'" class="<?= isset($_SESSION['username']) ? 'd-none' : '' ?>">Register</button>
             </div>
         </div>
     </Header>

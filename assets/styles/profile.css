@@ -1,0 +1,109 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f9fafb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Profile Card */
+.profile-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  border: 3px solid rgb(38, 80, 172);
+}
+
+.profile-name {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: rgb(38, 80, 172);
+  margin-bottom: 0.5rem;
+}
+
+.profile-username {
+  font-size: 1rem;
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+.profile-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 1rem;
+}
+
+.profile-actions button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.edit-btn {
+  background: rgb(38, 80, 172);
+  color: white;
+}
+
+.edit-btn:hover {
+  background: rgb(30, 65, 140);
+}
+
+.logout-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.logout-btn:hover {
+  background: #dc2626;
+}
+
+.not-logged {
+  text-align: center;
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.not-logged h1 {
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.not-logged a {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: rgb(38, 80, 172);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}

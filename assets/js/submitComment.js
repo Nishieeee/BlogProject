@@ -2,6 +2,7 @@ const dialog = document.querySelector(".dialog");
 const commentForm = document.querySelector("#commentForm");
 const commentContainer = document.querySelector(".comments-lists");
 commentForm.addEventListener("submit", async (e) => {
+  e.preventDefault();
   const postId = dialog.dataset.postId;
   const comment = commentForm.querySelector("input[name='comment']").value;
 

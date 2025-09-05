@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BlogSite</title>
-    <link rel="stylesheet" href="../assets/styles/login.css">
+    <link rel="stylesheet" href="../assets/styles/register.css">
 </head>
 <body>
     <main>
@@ -19,7 +19,7 @@
                     <input type="submit" value="Sign In" class="signin">
                 </div>
                 <div class="gt-signup">
-                    <p><span>Don't have an account?</span> <a href="">Sign up</a></p>
+                    <p><span>Don't have an account?</span> <a href="registerPage.php">Sign up</a></p>
                 </div>
             </div>
         </form>

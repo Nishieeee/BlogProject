@@ -1,0 +1,104 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page background */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #2650ac, #4b79cf);
+}
+
+/* Form container */
+main {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
+
+/* Register form */
+.registerForm .login-container, .loginForm .login-container {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Header */
+.login-header h2 {
+  text-align: center;
+  color: #2650ac;
+  margin-bottom: 1rem;
+}
+
+/* Input fields */
+.login-input input {
+  width: 100%;
+  padding: 12px;
+  margin: 0.5rem 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.login-input input:focus {
+  border-color: #2650ac;
+  box-shadow: 0 0 5px rgba(38, 80, 172, 0.3);
+}
+
+/* Submit button */
+.signin {
+  background: #2650ac;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.signin:hover {
+  background: #1e3f8c;
+}
+
+/* Signup link */
+.gt-signup {
+  text-align: center;
+  font-size: 14px;
+}
+
+.gt-signup span {
+  color: #555;
+}
+
+.gt-signup a {
+  color: #2650ac;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.gt-signup a:hover {
+  text-decoration: underline;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -5,7 +5,7 @@ loginForm.addEventListener("submit", async (e) => {
   const username = loginForm.querySelector("input[name='username']").value;
 
   const password = loginForm.querySelector("input[name='password']").value;
-
+  const login_err = loginForm.querySelector("#login_error");
   const formData = new FormData();
   formData.append("username", username);
   formData.append("password", password);
@@ -21,7 +21,7 @@ loginForm.addEventListener("submit", async (e) => {
     alert("Log in Success");
     window.location.href = "index.php";
   } else {
-    alert("Error: ", data.error);
+    login_err.innerHTML = `${data.error}`;
   }
 });
 

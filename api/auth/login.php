@@ -11,7 +11,7 @@
         $sql = "SELECT * FROM users WHERE username = '$username' LIMIT 1";
         $result = $conn->query($sql);
 
-        if($result && $result->num_rows > 0) {
+        if($result->num_rows > 0 && $result) {
             $user = $result->fetch_assoc();
 
             if($password == $user['password']) {
@@ -31,7 +31,7 @@
             }
         } else {
             echo json_encode([
-                "success" => "false",
+                "success" => false,
                 "error" => "User not Found"
             ]);
         }

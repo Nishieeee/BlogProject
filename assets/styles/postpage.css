@@ -1,128 +1,130 @@
 /* Reset */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-        }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
 
-        /* Background */
-        body {
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            background: linear-gradient(135deg, #2650ac, #4b79cf);
-            padding: 20px;
-        }
+/* Background */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #2650ac, #4b79cf);
+  padding: 20px;
+}
 
-        /* Form wrapper */
-        .post-form {
-            width: 100%;
-            max-width: 600px;
-        }
+/* Form wrapper */
+.post-form {
+  width: 100%;
+  max-width: 600px;
+}
 
-        /* Card container */
-        .post-container {
-            background: #fff;
-            padding: 2rem;
-            border-radius: 12px;
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-            display: flex;
-            flex-direction: column;
-            gap: 1.2rem;
-            animation: fadeIn 0.4s ease-in-out;
-        }
+/* Card container */
+.post-container {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  animation: fadeIn 0.4s ease-in-out;
+}
 
-        /* Header */
-        .post-header h1 {
-            color: #2650ac;
-            margin-bottom: 0.3rem;
-            text-align: center;
-        }
+/* Header */
+.post-header h1 {
+  color: #2650ac;
+  margin-bottom: 0.3rem;
+  text-align: start;
+}
 
-        .post-header p {
-            text-align: center;
-            font-size: 14px;
-            color: #555;
-        }
+.post-header p {
+  text-align: start;
+  font-size: 14px;
+  color: #555;
+}
 
-        /* Form groups - FIXED: Removed incorrect selector */
-        .form-group {
-            display: flex;
-            flex-direction: column;
-            gap: 6px;
-        }
+/* Form groups - FIXED: Removed incorrect selector */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
 
-        .form-group label {
-            font-weight: 600;
-            color: #333;
-        }
+.form-group label {
+  font-weight: 600;
+  color: #333;
+}
 
-        /* Inputs and textarea */
-        .form-group input,
-        .form-group textarea {
-            padding: 12px;
-            border: 1px solid #ddd;
-            border-radius: 8px;
-            outline: none;
-            font-size: 14px;
-            transition: all 0.3s ease;
-        }
+/* Inputs and textarea */
+.form-group input,
+.form-group textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
 
-        .form-group input:focus,
-        .form-group textarea:focus {
-            border-color: #2650ac;
-            box-shadow: 0 0 5px rgba(38, 80, 172, 0.3);
-        }
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #2650ac;
+  box-shadow: 0 0 5px rgba(38, 80, 172, 0.3);
+}
 
-        /* File input */
-        input[type="file"] {
-            padding: 6px;
-            background: #f9f9f9;
-            cursor: pointer;
-        }
+/* File input */
+input[type="file"] {
+  padding: 6px;
+  background: #f9f9f9;
+  cursor: pointer;
+}
 
-        /* Submit button */
-        .submit-btn input {
-            width: 100%;
-            padding: 12px;
-            background: #2650ac;
-            color: #fff;
-            font-weight: 600;
-            border: none;
-            border-radius: 8px;
-            cursor: pointer;
-            transition: background 0.3s ease;
-        }
+/* Submit button */
+.submit-btn input {
+  width: 100%;
+  padding: 12px;
+  background: #2650ac;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
 
-        .submit-btn input:hover {
-            background: #1e3f8c;
-        }
+.submit-btn input:hover {
+  background: #1e3f8c;
+}
+.error_msg {
+    color: red;
+}
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 
-        /* Animation */
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(-15px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        /* Responsive */
-        @media (max-width: 480px) {
-            .post-container {
-                padding: 1.5rem;
-            }
-            .form-group input,
-            .form-group textarea {
-                font-size: 13px;
-            }
-            .submit-btn input {
-                padding: 10px;
-                font-size: 14px;
-            }
-        }
+/* Responsive */
+@media (max-width: 480px) {
+  .post-container {
+    padding: 1.5rem;
+  }
+  .form-group input,
+  .form-group textarea {
+    font-size: 13px;
+  }
+  .submit-btn input {
+    padding: 10px;
+    font-size: 14px;
+  }
+}

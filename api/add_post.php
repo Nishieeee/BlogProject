@@ -50,9 +50,9 @@ if (isset($_FILES['image']) && $_FILES['image']['error'] === 0) {
         $imagePath = "/uploads/" . $fileName;
     }
 }
-
-$sql = "INSERT INTO posts (title, content, tags, image)
-        VALUES ( '$title', '$content', '$tag', " . 
+$user_id = $SESSION['id'] ?? 0;
+$sql = "INSERT INTO posts (user_id, title, content, tags, image)
+        VALUES ('$user_id' '$title', '$content', '$tag', " . 
         ($imagePath ? "'$imagePath'" : "NULL") . ")";
 
 if ($conn->query($sql)) {

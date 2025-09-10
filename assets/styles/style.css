@@ -164,7 +164,9 @@ header {
 .post-content {
   padding: 15px 20px;
 }
-
+.post-description {
+  margin: 10px;
+}
 .post-tags {
   padding: 0 20px 15px;
 }

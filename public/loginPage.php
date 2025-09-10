@@ -25,6 +25,16 @@
             </div>
         </form>
     </main>
+    <div class="dialog">
+        <div class="dialog-container">
+            <div class="dialog-header">
+                <h1>Login Success</h1>
+            </div>
+            <div class="dialog-content">
+                <button onClick="window.location.href='index.php'">OK</button>
+            </div>
+        </div>
+    </div>
     <script src="../assets/js/logIn.js"></script>
 </body>
 </html>

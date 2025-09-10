@@ -9,11 +9,13 @@ registerForm.addEventListener("submit", async (e) => {
   const cofrmPass = registerForm.querySelector(
     "input[name='Cnfrmpassword']"
   ).value;
-  const username_error = document.querySelector('#username_error');
-  console.log(username_error);
+
+  const username_error = document.querySelector("#username_error");
   const pass_error = document.querySelector("#password_error");
   const cnfrm_pass_error = document.querySelector("#confirm_password_error");
-  if(username == "") {
+
+    
+  if (username === "") {
     username_error.innerHTML = "Please provide a username.";
   } else if (password.length < 8) {
     pass_error.innerHTML = "password should be 8 characters long";
